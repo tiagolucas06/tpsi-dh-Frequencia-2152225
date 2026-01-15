@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIDOC - Sumários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <img width="200px" src="Uni Madeira.png" alt="Universidade da Madeira">
+        <nav class="nav">
+            <a href="#">Início</a>
+        </nav>
+    </header>
+    <main class="layout">
+        <section class="card info">
+            <h1>Sumários</h1>
+            <p>Gestão e registo dos sumários das aulas.</p>
+        </section>
+
+        <section class="card form-container">
+            <form class="sumario-form">
+                <label>
+                    Unidade Curricular
+                    <select>
+                        <option>Design Hipermédia</option>
+                        <option>Programação</option>
+                    </select>
+                </label>
+
+                <label>
+                    Turma
+                    <select>
+                        <option>TPSI 1A</option>
+                        <option>TPSI 1B</option>
+                    </select>
+                </label>
+
+                <label>
+                    Data
+                    <input type="date">
+                </label>
+
+                <label>
+                    Sumário da Aula
+                    <textarea rows="6"></textarea>
+                </label>
+
+                <button>Guardar Sumário</button>
+            </form>
+        </section>
+
+        <aside class="card extra">
+            <details open>
+                <summary>Informações</summary>
+                <ul>
+                    <li>Preenchimento obrigatório</li>
+                    <li>Sumário visível aos alunos</li>
+                    <li>Não editável após submissão</li>
+                </ul>
+            </details>
+        </aside>
+    </main>
+    <form class="sumario-form">
+        <div class="field">
+            <label>Unidade Curricular</label>
+            <select>
+                <option>Design Hipermédia</option>
+                <option>Programação</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label>Turma</label>
+            <select>
+                <option>TPSI 1A</option>
+                <option>TPSI 1B</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label>Data</label>
+            <input type="date">
+        </div>
+
+        <div class="field full">
+            <label>Sumário da Aula</label>
+            <textarea rows="6"></textarea>
+        </div>
+
+        <button class="full">Guardar Sumário</button>
+    </form>
+
+    <section class="card calendario">
+        <header class="cal-header">
+            <input type="radio" name="mes" id="m1" checked>
+            <label for="m1">Jan</label>
+
+            <input type="radio" name="mes" id="m2">
+            <label for="m2">Fev</label>
+
+            <input type="radio" name="mes" id="m3">
+            <label for="m3">Mar</label>
+
+            <input type="radio" name="mes" id="m4">
+            <label for="m4">Abr</label>
+
+            <input type="radio" name="mes" id="m5">
+            <label for="m5">Mai</label>
+
+            <input type="radio" name="mes" id="m6">
+            <label for="m6">Jun</label>
+
+            <input type="radio" name="mes" id="m7">
+            <label for="m7">Jul</label>
+
+            <input type="radio" name="mes" id="m8">
+            <label for="m8">Ago</label>
+
+            <input type="radio" name="mes" id="m9">
+            <label for="m9">Set</label>
+
+            <input type="radio" name="mes" id="m10">
+            <label for="m10">Out</label>
+
+            <input type="radio" name="mes" id="m11">
+            <label for="m11">Nov</label>
+
+            <input type="radio" name="mes" id="m12">
+            <label for="m12">Dez</label>
+        </header>
+
+        <div class="weekdays">
+            <span>Seg</span><span>Ter</span><span>Qua</span>
+            <span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span>
+        </div>
+
+        <div class="month m1">
+            <span></span><span></span><span></span>
+            <label><input type="radio" name="dia">1</label>
+            <label><input type="radio" name="dia">2</label>
+            <label><input type="radio" name="dia">3</label>
+            <label><input type="radio" name="dia">4</label>
+            <label><input type="radio" name="dia">5</label>
+            <label><input type="radio" name="dia">6</label>
+            <label><input type="radio" name="dia">7</label>
+            <label><input type="radio" name="dia">8</label>
+            <label><input type="radio" name="dia">9</label>
+            <label><input type="radio" name="dia">10</label>
+            <label><input type="radio" name="dia">11</label>
+            <label><input type="radio" name="dia">12</label>
+            <label><input type="radio" name="dia">13</label>
+            <label><input type="radio" name="dia">14</label>
+            <label><input type="radio" name="dia">15</label>
+            <label><input type="radio" name="dia">16</label>
+            <label><input type="radio" name="dia">17</label>
+            <label><input type="radio" name="dia">18</label>
+            <label><input type="radio" name="dia">19</label>
+            <label><input type="radio" name="dia">20</label>
+            <label><input type="radio" name="dia">21</label>
+            <label><input type="radio" name="dia">22</label>
+            <label><input type="radio" name="dia">23</label>
+            <label><input type="radio" name="dia">24</label>
+            <label><input type="radio" name="dia">25</label>
+            <label><input type="radio" name="dia">26</label>
+            <label><input type="radio" name="dia">27</label>
+            <label><input type="radio" name="dia">28</label>
+            <label><input type="radio" name="dia">29</label>
+            <label><input type="radio" name="dia">30</label>
+            <label><input type="radio" name="dia">31</label>
+        </div>
+
+    </section>
+
+
+    <section class="card alunos">
+        <details open>
+            <summary>Lista de Alunos – TPSI 1A</summary>
+
+            <div class="alunos-grid">
+                <span class="head">Nº</span>
+                <span class="head">Nome</span>
+                <span class="head">Presença</span>
+
+                <span>1</span>
+                <span>Ana Sousa</span>
+                <div class="presencas">
+                    <input type="radio" name="a1" id="a1p" checked>
+                    <label for="a1p">Presente</label>
+
+                    <input type="radio" name="a1" id="a1a">
+                    <label for="a1a">Ausente</label>
+                </div>
+
+                <span>2</span>
+                <span>Antonio Camacho</span>
+                <div class="presencas">
+                    <input type="radio" name="a2" id="a2p">
+                    <label for="a2p">Presente</label>
+
+                    <input type="radio" name="a2" id="a2a" checked>
+                    <label for="a2a">Ausente</label>
+                </div>
+
+                <span>3</span>
+                <span>Daniel Bettencourt</span>
+                <div class="presencas">
+                    <input type="radio" name="a3" id="a3p">
+                    <label for="a3p">Presente</label>
+
+                    <input type="radio" name="a3" id="a3a" checked>
+                    <label for="a3a">Ausente</label>
+                </div>
+
+                <span>4</span>
+                <span>Fabio Silva</span>
+                <div class="presencas">
+                    <input type="radio" name="a4" id="a4p">
+                    <label for="a4p">Presente</label>
+
+                    <input type="radio" name="a4" id="a4a" checked>
+                    <label for="a4a">Ausente</label>
+                </div>
+
+                <span>5</span>
+                <span>Gabriela Santos</span>
+                <div class="presencas">
+                    <input type="radio" name="a5" id="a5p">
+                    <label for="a5p">Presente</label>
+
+                    <input type="radio" name="a5" id="a5a" checked>
+                    <label for="a5a">Ausente</label>
+                </div>
+
+                <span>6</span>
+                <span>Tiago Lucas</span>
+                <div class="presencas">
+                    <input type="radio" name="a6" id="a6p">
+                    <label for="a6p">Presente</label>
+
+                    <input type="radio" name="a6" id="a6a" checked>
+                    <label for="a6a">Ausente</label>
+                </div>
+
+                <span>7</span>
+                <span>Tania Suarez</span>
+                <div class="presencas">
+                    <input type="radio" name="a7" id="a7p">
+                    <label for="a7p">Presente</label>
+
+                    <input type="radio" name="a7" id="a7a" checked>
+                    <label for="a7a">Ausente</label>
+                </div>
+
+                <span>8</span>
+                <span>Vitor Hugo</span>
+                <div class="presencas">
+                    <input type="radio" name="a8" id="a8p">
+                    <label for="a8p">Presente</label>
+
+                    <input type="radio" name="a8" id="a8a" checked>
+                    <label for="a8a">Ausente</label>
+                </div>
+            </div>
+        </details>
+    </section>
+
+    <section class="card historico">
+        <details>
+            <summary>Histórico de Sumários</summary>
+
+            <article class="sumario-item">
+                <header>
+                    <h3>12/01/2026 — Design Hipermédia</h3>
+                    <span class="turma">TPSI 1A</span>
+                </header>
+                <p>Todos Presentes</p>
+            </article>
+
+            <article class="sumario-item">
+                <header>
+                    <h3>08/01/2026 — Design Hipermédia</h3>
+                    <span class="turma">TPSI 1A</span>
+                </header>
+                <p>Todos Presentes</p>
+            </article>
+        </details>
+    </section>
+
+    <button class="theme-toggle" aria-label="Alternar tema">🌓</button>
+
+    <footer class="footer">
+        <nav>
+            <a href="#">Contactos</a>
+            <a href="#">Privacidade</a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>

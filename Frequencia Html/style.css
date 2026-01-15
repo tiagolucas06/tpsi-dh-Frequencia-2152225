@@ -1,0 +1,414 @@
+:root {
+    --bg: #ffffff;
+    --text: #111;
+    --primary: #0066cc;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #111;
+        --text: #eee;
+        --primary: #4da3ff;
+    }
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+.nav a {
+    margin: 0 0.5rem;
+    text-decoration: none;
+    color: var(--text);
+    position: relative;
+}
+
+.nav a::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    transition: width 0.3s;
+}
+
+.nav a:hover::after {
+    width: 100%;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 2fr 3fr 1fr;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+form {
+    display: grid;
+    gap: 1rem;
+}
+
+input, select, textarea, button {
+    width: 100%;
+    padding: 0.5rem;
+}
+
+button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+@media (width < 768px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .nav {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+.card {
+    background: color-mix(in srgb, var(--bg), var(--primary) 5%);
+    padding: 1rem;
+    border-radius: 12px;
+}
+
+.form-container {
+    container-type: inline-size;
+}
+
+@container (width < 400px) {
+    .sumario-form {
+        gap: 0.5rem;
+    }
+
+    textarea {
+        font-size: 0.9rem;
+    }
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--primary);
+}
+
+@media (width < 600px) {
+    .header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+.sumario-form {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 1rem;
+}
+
+.field {
+    display: grid;
+    grid-column: span 2;
+    grid-template-columns: subgrid;
+}
+
+.field label {
+    align-self: center;
+}
+
+.full {
+    grid-column: span 2;
+}
+
+:root {
+    --bg-light: #f5f7fa;
+    --text-light: #111;
+    --bg-dark: #0f172a;
+    --text-dark: #e5e7eb;
+    --primary: #2563eb;
+}
+
+body {
+    background: var(--bg-light);
+    color: var(--text-light);
+}
+
+body:has(.theme-toggle:active) {
+    background: var(--bg-dark);
+    color: var(--text-dark);
+}
+
+button {
+    border-radius: 999px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.info h1 {
+    margin-bottom: 0.2rem;
+}
+
+.info p {
+    opacity: 0.8;
+    font-size: 0.9rem;
+}
+
+.alunos-grid {
+    display: grid;
+    grid-template-columns: 40px 1fr 100px;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.alunos-grid .head {
+    font-weight: bold;
+    border-bottom: 1px solid currentColor;
+}
+
+.presente {
+    color: green;
+    font-weight: 600;
+}
+
+.ausente {
+    color: red;
+    font-weight: 600;
+}
+
+@media (width < 500px) {
+    .alunos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .alunos-grid span {
+        padding: 0.25rem 0;
+    }
+
+    .alunos-grid .head {
+        display: none;
+    }
+}
+
+.presencas {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.presencas input {
+    display: none;
+}
+
+.presencas label {
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid currentColor;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+.presencas input:checked + label {
+    background: var(--primary);
+    color: white;
+}
+
+.historico details {
+    display: grid;
+    gap: 1rem;
+}
+
+.sumario-item {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+}
+
+.sumario-item header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.turma {
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+.calendario-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.4rem;
+    margin-top: 1rem;
+}
+
+.calendario-grid input {
+    display: none;
+}
+
+.calendario-grid label,
+.calendario-grid .head {
+    text-align: center;
+    padding: 0.5rem 0;
+    border-radius: 8px;
+}
+
+.calendario-grid .head {
+    font-weight: bold;
+    opacity: 0.7;
+}
+
+.calendario-grid label {
+    cursor: pointer;
+    border: 1px solid currentColor;
+}
+
+.calendario-grid input:checked + label {
+    background: var(--primary);
+    color: white;
+}
+
+@media (width < 500px) {
+    .calendario-grid label {
+        padding: 0.4rem 0;
+        font-size: 0.85rem;
+    }
+}
+
+.meses {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.meses input {
+    display: none;
+}
+
+.meses label {
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    border: 1px solid currentColor;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.meses input:checked + label {
+    background: var(--primary);
+    color: white;
+}
+
+#jan:checked ~ .mes-janeiro {
+    display: grid;
+}
+
+#fev:checked ~ .mes-fevereiro {
+    display: grid;
+}
+
+.cal-header {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+.cal-header input {
+    display: none;
+}
+
+.cal-header label {
+    text-align: center;
+    padding: 0.3rem 0;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 0.75rem;
+    border: 1px solid currentColor;
+}
+
+.cal-header input:checked + label {
+    background: var(--primary);
+    color: white;
+}
+
+.weekdays,
+.month {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.3rem;
+}
+
+.weekdays span {
+    text-align: center;
+    font-weight: 600;
+    opacity: 0.6;
+    font-size: 0.75rem;
+}
+
+.month label {
+    text-align: center;
+    padding: 0.6rem 0;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid color-mix(in srgb, currentColor 30%, transparent);
+    font-size: 0.85rem;
+}
+
+.month input {
+    display: none;
+}
+
+.month input:checked + span,
+.month label:has(input:checked) {
+    background: var(--primary);
+    color: white;
+}
+
+#m1:checked ~ .m1,
+#m2:checked ~ .m2,
+#m3:checked ~ .m3,
+#m4:checked ~ .m4,
+#m5:checked ~ .m5,
+#m6:checked ~ .m6,
+#m7:checked ~ .m7,
+#m8:checked ~ .m8,
+#m9:checked ~ .m9,
+#m10:checked ~ .m10,
+#m11:checked ~ .m11,
+#m12:checked ~ .m12 {
+    display: grid;
+}
+
+@media (width < 500px) {
+    .cal-header {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .month label {
+        padding: 0.4rem 0;
+        font-size: 0.75rem;
+    }
+}
